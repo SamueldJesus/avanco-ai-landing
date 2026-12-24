@@ -1,8 +1,14 @@
+.next/
 node_modules/
+out/
 dist/
 .vite/
 .vercel/
-.env
-.env.*
-*.tsbuildinfo
+.agents/
+.codex/
 previews/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+.DS_Store
